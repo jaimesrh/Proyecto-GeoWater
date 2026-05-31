@@ -1,4 +1,4 @@
-/* --- VARIABLES Y RESET (Estilo Limpio y Moderno) --- */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
@@ -36,7 +36,6 @@ body { background-color: var(--bg-app); color: var(--texto-principal); -webkit-f
 .admin-rol:hover { border-color: var(--naranja-alerta); }
 .admin-rol:hover i { color: var(--naranja-alerta); }
 
-/* --- APLICACIÓN PRINCIPAL Y BARRA LATERAL --- */
 .app-container { display: flex; height: 100vh; overflow: hidden; }
 .sidebar { width: 280px; background: var(--bg-panel); border-right: 1px solid var(--borde); padding: 30px 24px; display: flex; flex-direction: column; justify-content: space-between; z-index: 10;}
 .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; color: var(--azul-geo); font-size: 1.3rem; }

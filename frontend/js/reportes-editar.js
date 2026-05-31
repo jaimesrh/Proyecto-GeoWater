@@ -1,14 +1,13 @@
 const API   = 'http://localhost:3000/api/reportes';
 const token = sessionStorage.getItem('token');
 
-// Verificar sesión
+
 if (!token) window.location.href = 'login.html';
 
-// Leer el id de la URL
+
 const params = new URLSearchParams(window.location.search);
 const id = params.get('id');
 
-// Si no hay id válido, mostrar error
 if (!id || isNaN(id)) {
   document.getElementById('spinnerCarga').classList.add('d-none');
   document.getElementById('errorId').classList.remove('d-none');
@@ -32,11 +31,10 @@ function cargarReporte() {
     .then(data => {
       if (!data) return;
 
-      // Ocultar spinner y mostrar formulario
       document.getElementById('spinnerCarga').classList.add('d-none');
       document.getElementById('formulario').classList.remove('d-none');
 
-      // Llenar los campos con los datos del reporte
+     
       document.getElementById('mostrarId').value      = data.id;
       document.getElementById('inputDescripcion').value = data.descripcion;
       document.getElementById('inputGravedad').value  = data.gravedad;

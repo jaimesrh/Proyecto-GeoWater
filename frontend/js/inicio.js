@@ -2,15 +2,13 @@ const API   = 'http://localhost:3000/api';
 const token = sessionStorage.getItem('token');
 const nombre = sessionStorage.getItem('nombre');
 
-// 1. Verificar sesión al cargar
+
 if (!token) {
   window.location.href = 'login.html';
 }
 
-// 2. Mostrar nombre en navbar
 document.getElementById('nombreUsuario').textContent = nombre || '';
 
-// 3. Cargar datos del inicio
 function cargarInicio() {
   fetch(`${API}/inicio`, {
     headers: { 'Authorization': `Bearer ${token}` }
@@ -35,7 +33,7 @@ function cargarInicio() {
           weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
         });
 
-      // Iconos y etiquetas por módulo
+      
       const info = {
         reportes:     { icon: '📋', label: 'Reportes de Fugas',  color: 'danger' },
         tecnicos:     { icon: '🔧', label: 'Técnicos',           color: 'primary' },
@@ -63,7 +61,7 @@ function cargarInicio() {
           </div>`;
       });
 
-      // Tarjeta de resumen
+      
       if (data.resumen) {
         Object.keys(data.resumen).forEach(key => {
           contenedor.innerHTML += `

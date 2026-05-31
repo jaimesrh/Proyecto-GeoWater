@@ -1,7 +1,7 @@
 const API   = 'http://localhost:3000/api/tecnicos';
 const token = sessionStorage.getItem('token');
 
-// Verificar sesión
+
 if (!token) window.location.href = 'login.html';
 
 function crearTecnico() {

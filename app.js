@@ -1,13 +1,12 @@
 
 let baseDeDatosFugas = []; 
-const API_URL = 'http://localhost:3000/api/fugas'; // URL de tu nuevo backend
+const API_URL = 'http://localhost:3000/api/fugas'; 
 
 
 let mapaReporte, mapaAdmin;
 let marcadorReporte = null;
 let marcadoresAdmin = [];
 
-// Función para descargar los datos del backend
 async function cargarFugas() {
     try {
         const respuesta = await fetch(API_URL);
@@ -228,7 +227,7 @@ function dibujarPinesAdmin() {
     marcadoresAdmin = [];
 
     baseDeDatosFugas.forEach(fuga => {
-        // Colores según estado simulando íconos
+       
         let color = fuga.estado === 'pendiente' ? 'red' : fuga.estado === 'proceso' ? 'orange' : 'green';
         
        
