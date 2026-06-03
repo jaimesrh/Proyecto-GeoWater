@@ -9,15 +9,15 @@
 <body class="bg-light">
 
   <nav class="navbar navbar-dark bg-danger shadow-sm">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="inicio.html">💧 GeoWater</a>
-      <div class="ms-auto d-flex align-items-center gap-3">
-        <span class="text-white" id="nombreUsuario"></span>
-        <button class="btn btn-outline-light btn-sm" onclick="cerrarSesion()">Cerrar Sesión</button>
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="inicio.html">💧 GeoWater</a>
+        <div class="ms-auto d-flex align-items-center gap-3">
+          <a href="inicio.html" class="btn btn-outline-light btn-sm">🏠 Inicio</a>
+          <span class="text-white" id="nombreUsuario"></span>
+          <button class="btn btn-outline-light btn-sm" onclick="cerrarSesion()">Cerrar Sesión</button>
+        </div>
       </div>
-    </div>
-  </nav>
-
+    </nav>
   <div class="container mt-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
       <div>
@@ -54,7 +54,7 @@
 
     <p id="contador" class="text-muted mt-2">Mostrando 0 reportes</p>
   </div>
-
+  <script src="./js/config.js"></script>
   <script src="./js/reportes.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>

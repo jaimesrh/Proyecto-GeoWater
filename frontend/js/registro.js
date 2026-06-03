@@ -1,5 +1,5 @@
-const API = 'http://localhost:3000/api/auth';
-
+//const API = 'http://localhost:3000/api/auth';
+const API = BASE_URL + '/api/auth';
 function registro() {
   const nombre   = document.getElementById('inputNombre').value.trim();
   const email    = document.getElementById('inputEmail').value.trim();

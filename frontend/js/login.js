@@ -1,5 +1,5 @@
-const API = 'http://localhost:3000/api/auth';
-
+//const API = 'http://localhost:3000/api/auth';
+const API = BASE_URL + '/api/auth';
 function login() {
   const email    = document.getElementById('inputEmail').value.trim();
   const password = document.getElementById('inputPassword').value.trim();
@@ -15,7 +15,9 @@ function login() {
 
   fetch(`${API}/login`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json',
+     'Bypass-Tunnel-Reminder': 'true'
+     },
     body: JSON.stringify({ email, password })
   })
     .then(res => res.json())

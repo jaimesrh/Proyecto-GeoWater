@@ -1,4 +1,5 @@
-const API   = 'http://localhost:3000/api/tecnicos';
+const API = BASE_URL + '/api/tecnicos';
+//const API   = 'http://localhost:3000/api/tecnicos';
 const token = sessionStorage.getItem('token');
 
 

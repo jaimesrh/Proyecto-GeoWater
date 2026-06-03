@@ -1,3 +1,6 @@
 Estar en acarpeta backend para ejectuar los comandos y si correcta funcion
 node crearTablas.js
 node server.js
+npx localtunnel --port 3000
+http://10.10.252.57:5502/Programacion%20web/GEOWATER/frontend/login.html
+https://ready-pandas-watch.loca.lt/Programacion%20web/GEOWATER/frontend/registro.html
